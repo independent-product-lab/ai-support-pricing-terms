@@ -1,0 +1,155 @@
+{
+  "scope": "A verification date covers monitored sections of the cited disclosure sources only. It is the earliest latest unchanged check across all sources for that row. A missing date means coverage was incomplete. The vendor terms and original observation dates remain those of the approved study.",
+  "checkedThrough": "2026-12-18",
+  "rows": {
+    "ada-ai-agent": {
+      "lastVerified": null,
+      "checkedSources": {
+        "src-ada-email": "2026-12-13"
+      },
+      "incompleteSources": [
+        "src-ada-platform",
+        "src-ada-terms"
+      ]
+    },
+    "amazon-connect-customer": {
+      "lastVerified": null,
+      "checkedSources": {
+        "src-aws-connect-customer-pricing": "2026-12-18"
+      },
+      "incompleteSources": [
+        "src-aws-connect-appendix"
+      ]
+    },
+    "crescendo-ai-cx-platform": {
+      "lastVerified": "2026-12-13",
+      "checkedSources": {
+        "src-crescendo-guarantee": "2026-12-13"
+      },
+      "incompleteSources": []
+    },
+    "decagon-ai-agents": {
+      "lastVerified": "2026-12-18",
+      "checkedSources": {
+        "src-decagon-pricing": "2026-12-18"
+      },
+      "incompleteSources": []
+    },
+    "forethought-solve": {
+      "lastVerified": "2026-12-18",
+      "checkedSources": {
+        "src-forethought-pricing": "2026-12-18"
+      },
+      "incompleteSources": []
+    },
+    "freshworks-freddy-ai-agent": {
+      "lastVerified": "2026-12-13",
+      "checkedSources": {
+        "src-freshdesk-pricing": "2026-12-18",
+        "src-freshworks-session-faq": "2026-12-13"
+      },
+      "incompleteSources": []
+    },
+    "gladly-ai": {
+      "lastVerified": "2026-12-18",
+      "checkedSources": {
+        "src-gladly-model": "2026-12-18"
+      },
+      "incompleteSources": []
+    },
+    "google-cloud-conversational-agents": {
+      "lastVerified": "2026-12-18",
+      "checkedSources": {
+        "src-google-conversational-agents-pricing": "2026-12-18"
+      },
+      "incompleteSources": []
+    },
+    "gorgias-ai-agent": {
+      "lastVerified": "2026-12-13",
+      "checkedSources": {
+        "src-gorgias-billing": "2026-12-13",
+        "src-gorgias-pricing": "2026-12-18"
+      },
+      "incompleteSources": []
+    },
+    "hubspot-customer-agent": {
+      "lastVerified": "2026-12-13",
+      "checkedSources": {
+        "src-hubspot-resolution": "2026-12-13"
+      },
+      "incompleteSources": []
+    },
+    "ibm-watsonx-assistant": {
+      "lastVerified": null,
+      "checkedSources": {
+        "src-ibm-plan": "2026-12-13"
+      },
+      "incompleteSources": [
+        "src-ibm-catalog"
+      ]
+    },
+    "intercom-fin": {
+      "lastVerified": "2026-12-13",
+      "checkedSources": {
+        "src-intercom-outcomes": "2026-12-13"
+      },
+      "incompleteSources": []
+    },
+    "kustomer-ai-agents": {
+      "lastVerified": "2026-12-13",
+      "checkedSources": {
+        "src-kustomer-billable": "2026-12-13",
+        "src-kustomer-terms": "2026-12-13"
+      },
+      "incompleteSources": []
+    },
+    "microsoft-copilot-studio": {
+      "lastVerified": null,
+      "checkedSources": {},
+      "incompleteSources": [
+        "src-microsoft-pricing",
+        "src-microsoft-rates"
+      ]
+    },
+    "salesforce-agentforce-service": {
+      "lastVerified": null,
+      "checkedSources": {
+        "src-salesforce-pricing": "2026-12-18"
+      },
+      "incompleteSources": [
+        "src-salesforce-conversation-usage"
+      ]
+    },
+    "sierra-ai-agent": {
+      "lastVerified": "2026-12-18",
+      "checkedSources": {
+        "src-sierra-outcome-pricing": "2026-12-18"
+      },
+      "incompleteSources": []
+    },
+    "tidio-lyro": {
+      "lastVerified": "2026-12-13",
+      "checkedSources": {
+        "src-tidio-limit": "2026-12-13",
+        "src-tidio-pricing": "2026-12-18"
+      },
+      "incompleteSources": []
+    },
+    "yuma-support-ai": {
+      "lastVerified": "2026-12-18",
+      "checkedSources": {
+        "src-yuma-pricing": "2026-12-18"
+      },
+      "incompleteSources": []
+    },
+    "zendesk-ai-agents": {
+      "lastVerified": "2026-12-13",
+      "checkedSources": {
+        "src-zendesk-allowance-upgrade": "2026-12-13",
+        "src-zendesk-pricing": "2026-12-18",
+        "src-zendesk-tiers": "2026-12-13"
+      },
+      "incompleteSources": []
+    }
+  }
+}
